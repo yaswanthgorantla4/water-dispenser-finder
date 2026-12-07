@@ -8,6 +8,11 @@ The client is written in **Vue 3 + TypeScript** and uses **OpenLayers 10**. Disp
 
 ![Water Dispenser Finder](docs/screenshots/ui_filter.png)
 
+## Project documents
+
+- [Presentation slides (PDF)](docs/Water_Dispenser_Finder_Presentation.pdf)
+- [Technical report (PDF)](docs/Water_Dispenser_Finder_Technical_Report.pdf)
+
 ## Features
 
 - OpenStreetMap background map with OpenLayers; dispenser markers; zoom, pan and keyboard map interaction
