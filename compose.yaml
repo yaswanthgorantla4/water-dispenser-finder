@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: water
+      POSTGRES_USER: water
+      POSTGRES_PASSWORD: localwater
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/10-water.sql:ro
+  geoserver:
+    image: docker.osgeo.org/geoserver:2.27.2
+    ports:
+      - '127.0.0.1:8090:8080'
+    depends_on:
+      - db
+    volumes:
+      - geodata:/opt/geoserver_data
+volumes:
+  dbdata:
+  geodata:

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+geoserver_data/
+postgres_data/
+*.zip
+
+# Academic submission copies contain private student information.
+/Water_Dispenser*_Presentation.*
+/Water_Dispenser_Finder_Technical_Report.pdf
+/Final_Submission/
