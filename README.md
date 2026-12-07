@@ -225,6 +225,9 @@ Import verified drinking water locations, search by name, advanced filtering, cu
 ## Author
 
 **Yaswanth Gorantla**, M.Sc. Computer Science, HAW Kiel
+
+**Matriculation number:** 955313
+
 Course: Geographical Web Applications, Winter Semester 2026/27
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
